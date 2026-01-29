@@ -1,0 +1,43 @@
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+.terraform.lock.hcl
+terraform.tfplan
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+lambda_env/
+*.egg-info/
+dist/
+build/
+
+# Lambda packages
+lambda/layer/
+**/lambda_layer.zip
+
+# OS
+.DS_Store
+*.swp
+*.swo
+.idea/
+.vscode/
+
+# Secrets
+*.pem
+*.key
+credentials
+
+# Docker
+.dockerignore
+
+# Local test files
+response.json
+test_output.txt
